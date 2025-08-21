@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Function Demo</title>
+    <!-- Link to your external JavaScript file -->
+    <script src="code.js"></script>
+    <link href="main.css" rel="stylesheet">
+</head>
+<body>
+  <div class="topnav">
+    <div class="wrap">
+      <div class="brand">Mitchel Moss • CSC102</div>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="meme.html">Meme</a>
+        <a href="game.html">Game</a>
+        <a href="palindrome.html">Palindrome</a>
+        <a href="validation.html">User Validation</a>
+        <a href="boards.html">Objectives</a>
+        <a href="uat.html">UAT Space</a>
+        <a href="table.html">Table</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <header>
+        <!-- Example from class: heading and button -->
+        <h1 id="heading">Welcome to my page</h1>
+        <button onclick="updateText();">Change Text</button>
+    </header>
+
+    <!-- Assignment-required code starts here -->
+
+    <!-- Casino game title -->
+    <h2>Quark's Casino - CRAPS Game</h2>
+
+    <!-- Form to get player's name (must use form and submit) -->
+    <form id="playerForm" onsubmit="return setPlayerName();">
+        <label for="playerName">Enter your name:</label>
+        <input type="text" id="playerName" required>
+        <input type="submit" value="Submit Name">
+    </form>
+
+    <!-- Button to play the game, starts disabled -->
+    <button id="playButton" onclick="playGame()" disabled>Roll the Dice!</button>
+
+    <!-- Output areas for the game -->
+    <div id="nameOutput"></div>
+    <div id="gameOutput"></div>
+  <footer>Mitchel Moss • UAT</footer>
+  </main>
+</body>
+</html>

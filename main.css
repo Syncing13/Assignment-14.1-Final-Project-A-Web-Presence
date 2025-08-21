@@ -1,0 +1,102 @@
+/*
+  Name: Mitchel Moss
+  Assignment 7.1: Event Driven Programming
+  main.css file
+*/
+
+/* Set page background and font */
+body {
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(to bottom right, #f0f8ff, #e6e6fa);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  text-align: center;
+}
+
+/* Style page heading */
+h1 {
+  color: #4b0082; /* deep purple */
+  margin-bottom: 30px;
+}
+
+/* Navigation bar styling (kept but simplified for consistency) */
+nav {
+  width: 200px;
+  float: left;
+  padding: 5px;
+  line-height: 30px;
+}
+
+/* Style Start and Stop buttons consistently */
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  background-color: #4b0082; /* deep purple */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #999999; /* grey when disabled */
+  cursor: not-allowed;
+}
+
+button:hover:enabled {
+  background-color: #6a0dad; /* slightly lighter purple on hover */
+}
+
+/* Meme image styling for border, shadow, and movement */
+#memeImage {
+  width: 250px;
+  border: 5px solid #4b0082; /* deep purple border */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  position: absolute; /* required for JS movement */
+}
+
+/* Footer styling for clean page end */
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 50px;
+  color: #333333;
+}
+
+
+/* ---- Global Layout & Nav Bar ---- */
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: #0f1221; color: #e8e8f0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+a { color: #a98bff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1000px; margin: 0 auto; padding: 24px; }
+
+/* Top nav */
+.topnav { background: #171a2f; border-bottom: 1px solid #2b2f51; }
+.topnav .wrap { display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 12px 24px; }
+.brand { font-weight: 700; letter-spacing: 0.5px; color: #ffffff; }
+.menu { display: flex; flex-wrap: wrap; gap: 10px; }
+.menu a { padding: 8px 12px; border-radius: 10px; background: #1d2140; border: 1px solid #2e3566; }
+.menu a:hover { background: #262c5e; }
+
+/* Cards */
+.card { background: #161a33; border: 1px solid #2b2f51; border-radius: 14px; padding: 18px; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+
+/* Buttons */
+button, .btn { background: #6c5ce7; color: white; border: none; padding: 10px 14px; border-radius: 10px; cursor: pointer; }
+button:hover, .btn:hover { filter: brightness(1.1); }
+button:disabled { opacity: .6; cursor: not-allowed; }
+
+/* Forms */
+form { display: grid; gap: 10px; }
+input[type="text"], input[type="email"], input[type="number"] { padding: 10px; border: 1px solid #2b2f51; border-radius: 10px; background: #0f142b; color: #e8e8f0; }
+input[type="submit"] { background: #6c5ce7; color: #fff; border: none; padding: 10px 14px; border-radius: 10px; cursor: pointer; }
+#result, #message, #secret, #gameOutput, #nameOutput { margin-top: 10px; font-weight: 600; }
+
+/* Media */
+img.responsive { max-width: 100%; height: auto; display: block; }
+footer { margin: 40px 0 20px; opacity: .8; font-size: 14px; text-align: center; }

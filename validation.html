@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Input Validation</title>
+  <link rel="stylesheet" href="main.css">
+  <script src="validation.js"></script>
+</head>
+<body>
+  <div class="topnav">
+    <div class="wrap">
+      <div class="brand">Mitchel Moss • CSC102</div>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="meme.html">Meme</a>
+        <a href="game.html">Game</a>
+        <a href="palindrome.html">Palindrome</a>
+        <a href="validation.html">User Validation</a>
+        <a href="boards.html">Objectives</a>
+        <a href="uat.html">UAT Space</a>
+        <a href="table.html">Table</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="card">
+      <h1>Welcome to the Secret Portal</h1>
+      <form id="userForm">
+        <input type="text" id="firstName" placeholder="First Name" required>
+        <input type="text" id="lastName" placeholder="Last Name" required>
+        <input type="text" id="zip" placeholder="Zip Code (5 digits)" required>
+        <input type="submit" value="Enter the Portal">
+      </form>
+      <div id="message"></div>
+      <div id="secret"></div>
+    </div>
+    <footer>Mitchel Moss • UAT</footer>
+  </main>
+</body>
+</html>

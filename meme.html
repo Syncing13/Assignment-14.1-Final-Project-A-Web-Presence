@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meme Movement + Sound</title>
+  <link rel="stylesheet" href="main.css">
+  <script src="move.js"></script>
+</head>
+<body>
+  <div class="topnav">
+    <div class="wrap">
+      <div class="brand">Mitchel Moss • CSC102</div>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="meme.html">Meme</a>
+        <a href="game.html">Game</a>
+        <a href="palindrome.html">Palindrome</a>
+        <a href="validation.html">User Validation</a>
+        <a href="boards.html">Objectives</a>
+        <a href="uat.html">UAT Space</a>
+        <a href="table.html">Table</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <h1>Move the Meme!</h1>
+
+    <div class="card">
+      <div style="display:flex; gap:10px; flex-wrap: wrap;">
+        <button id="startBtn" onclick="startMoving()">Start</button>
+        <button id="stopBtn" onclick="stopMoving()" disabled>Stop</button>
+        <button id="muteBtn" onclick="toggleSound()">🔊 Sound On</button>
+      </div>
+      <p>Tip: Click Start to animate the image randomly around the screen.</p>
+    </div>
+
+    <img id="memeImage" class="responsive" src="meme.jpg" alt="A fun programming meme">
+
+    <audio id="bgSound" autoplay loop>
+      <source src="us-lab-background.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <footer>Mitchel Moss | University of Advancing Technology</footer>
+  </main>
+</body>
+</html>
